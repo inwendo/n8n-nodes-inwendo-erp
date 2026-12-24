@@ -52,7 +52,7 @@
 		]
 	},
 	"devDependencies": {
-		"@n8n/node-cli": "^0.54.3",
+		"@n8n/node-cli": "^1.7.4",
 		"@types/node": "^18.19.130",
 		"eslint": "^9.39.4",
 		"n8n-workflow": ">=1.0.0",
